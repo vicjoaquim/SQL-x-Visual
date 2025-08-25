@@ -1,0 +1,22 @@
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\SQL x Visual.exe
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\SQL x Visual.deps.json
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\SQL x Visual.runtimeconfig.json
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\SQL x Visual.dll
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\SQL x Visual.pdb
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\System.Data.SqlClient.dll
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\426152624\Documents\SQL x Visual\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.csproj.AssemblyReference.cache
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.AssemblyInfoInputs.cache
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.AssemblyInfo.cs
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.csproj.CoreCompileInputs.cache
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Vi.F4B1E53F.Up2Date
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.dll
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\refint\SQL x Visual.dll
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.pdb
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\SQL x Visual.genruntimeconfig.cache
+C:\Users\426152624\Documents\SQL x Visual\obj\Debug\net8.0\ref\SQL x Visual.dll
